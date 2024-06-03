@@ -18,3 +18,9 @@ The driver was originally added in kernel version 2.6.36 and was called qt602240
 atmel_mxt_ts in version 2.6.39 onwards.
 The atmel_mxt_ts driver is still present in the current v4.19 mainline Linux kernel
 https://github.com/torvalds/linux/blob/master/drivers/input/touchscreen/atmel_mxt_ts.c#L834 In that C code I can see how they access the I2C coordinates.
+
+### Inspiration sources
+
+https://github.com/petejohanson/maxtouch-zephyr-module/tree/main/drivers/input Very good Zephyr driver
+
+ The **Zephyr** Project strives to deliver the best-in-class RTOS for connected resource-constrained devices, built to be secure and safe.
