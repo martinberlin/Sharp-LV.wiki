@@ -30,5 +30,10 @@
   { P0_23, NULL, NULL, NULL },     // D7
 ```
 
- 
+### Target board to test this
+
+https://wiki.seeedstudio.com/XIAO_BLE/
+
+Pinout:
+![nRF52 Seeed pinout](https://files.seeedstudio.com/wiki/XIAO-BLE/pinout2.png)
 
