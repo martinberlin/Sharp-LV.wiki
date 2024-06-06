@@ -2,6 +2,12 @@
 
 [mXT144U Datasheet](https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/mXT144U%20Touchscreen%20Controller%20Product%20Datasheet.pdf)
 
+Fact's I've checked so far: After powering pin 1 VDD with 3.3V also DVVD (pin 8) also get's this voltage. This does not corresponds with the Datasheet PDF which states:
+**VddIO Enabled after Vdd**
+The power-up sequence that can be used in applications where VddIO must be powered up after Vdd, is shown in
+Figure 5-1.
+![mXT144U power-up sequence](https://github.com/martinberlin/Sharp-LV/assets/2692928/46db1259-405b-4595-90c3-93dfcb0a7f78)
+Pinout in the Flex PCB:
 ![Touch pinout](https://github.com/martinberlin/Sharp-LV/raw/main/research-documents/MOLEX-502426-TOUCH_Pinout.png)
 
 The 8 pin connector in the PCB corresponding LCSC component is: **C563931**
