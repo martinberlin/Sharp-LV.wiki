@@ -2,7 +2,7 @@
 
 [mXT144U Datasheet](https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/mXT144U%20Touchscreen%20Controller%20Product%20Datasheet.pdf)
 
-Fact's I've checked so far: After powering pin 1 VDD with 3.3V also DVVD (pin 8) also get's this voltage. This does not corresponds with the Datasheet PDF which states:
+Fact's I've checked so far: After powering pin 1 VDD with 3.3V also DVVD (pin 8) also get's this voltage. This does not corresponds with the Datasheet PDF of the seller which states that the pin should have 1.8V but also with this power sequence, which if I see right powers VDDIO after VDD:
 **VddIO Enabled after Vdd**
 The power-up sequence that can be used in applications where VddIO must be powered up after Vdd, is shown in
 Figure 5-1.
