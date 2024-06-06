@@ -32,3 +32,5 @@ https://github.com/torvalds/linux/blob/master/drivers/input/touchscreen/atmel_mx
 https://github.com/petejohanson/maxtouch-zephyr-module/tree/main/drivers/input Very good Zephyr driver
 
  The **Zephyr** Project strives to deliver the best-in-class RTOS for connected resource-constrained devices, built to be secure and safe.
+
+[Happiness library](https://gitlab.inria.fr/Loki/happiness/libhappiness/) A library that won't certainly make you happy but has another Michochip Capacitive sensors code examples
