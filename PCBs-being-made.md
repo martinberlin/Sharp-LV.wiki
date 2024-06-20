@@ -6,6 +6,4 @@
 
 ### ESP32S3 (silicon only, no PSRAM)
 
-![S3 silicon](https://github.com/martinberlin/Sharp-LV/assets/2692928/5f33ea71-9d8a-4fb1-8af0-fe7ed78752a8)
-
-50% done
+![S3 silicon SHARP LCD](https://github.com/martinberlin/Sharp-LV/assets/2692928/7f50d74e-5376-40bd-b3ef-7515248fca3f)
